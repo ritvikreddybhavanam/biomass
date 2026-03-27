@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "492284003268",
+    "project_id": "dtiproject-11f62",
+    "storage_bucket": "dtiproject-11f62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492284003268:android:7a5558c4c9b1129fefda91",
+        "android_client_info": {
+          "package_name": "com.example.Biomass"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn7G2bUyzXEK1cEt7rELqEyGQ7LvgzooQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
